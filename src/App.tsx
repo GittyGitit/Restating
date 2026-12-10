@@ -299,11 +299,12 @@ export default function App() {
             <h1 className="text-4xl md:text-6xl font-black tracking-tight mb-4 leading-tight">
               읽고 덮고 내 말로!
             </h1>
-            <p className="text-lg md:text-xl font-bold text-neutral-900 max-w-3xl leading-relaxed bg-white/80 border-4 border-black p-4 shadow-neo-sm">
+            <p className="text-lg md:text-xl font-bold text-neutral-900 max-w-4xl break-keep leading-relaxed bg-white/80 border-4 border-black p-4 shadow-neo-sm">
               AI가 들려준 답변, 혹시 그대로 베껴 쓰고 있진 않나요?
               <br className="hidden md:block" />
               눈으로 꼼꼼히 읽고, 화면을 덮은 뒤, 나의 목소리로 다시 말하며 진짜 내 생각으로 만들어 봅시다!
             </p>
+
           </div>
 
           {/* 2개의 메인 카드 버튼: 왼쪽 교사용, 오른쪽 학생용 */}
