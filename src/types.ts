@@ -1,26 +1,27 @@
-export interface LessonMaterial {
+export type ScreenMode =
+  | 'home'
+  | 'teacher'
+  | 'student-read'
+  | 'student-speak'
+  | 'student-feedback';
+
+export interface LessonData {
+  id: string;
   title: string;
-  content: string;
+  sourceText: string;
   keywords: string[];
   updatedAt: string;
 }
 
-export interface FeedbackResult {
-  stars: 1 | 2 | 3;
-  trafficLight: 'green' | 'yellow' | 'red';
-  summary: string;
-  missingPoints: string;
-  similarityWarning: boolean;
-  similarityMessage: string;
-}
-
 export interface StudentRecord {
   id: string;
-  studentId: string;
-  firstSpeech: string;
-  latestSpeech: string;
+  studentName: string;
+  lessonTitle: string;
+  spokenText: string;
+  matchedKeywords: string[];
+  missedKeywords: string[];
   feedbackSummary: string;
-  retryCount: number;
-  finalMemo: string;
+  detailedFeedback: string;
+  scoreLevel: 'excellent' | 'good' | 'try-again';
   createdAt: string;
 }

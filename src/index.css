@@ -1,7 +1,12 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-@layer base {
-  body {
-    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+@layer utilities {
+  .neo-box {
+    @apply border-4 border-black bg-white shadow-neo;
+  }
+  .neo-btn {
+    @apply border-4 border-black font-black shadow-neo-sm transition-transform active:translate-x-[3px] active:translate-y-[3px] active:shadow-none;
   }
 }
