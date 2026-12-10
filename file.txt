@@ -1,0 +1,12 @@
+read-cover-retell/
+├── index.html
+├── package.json
+├── README.md
+└── src/
+    ├── App.tsx
+    ├── index.css
+    ├── main.tsx
+    ├── types.ts
+    └── lib/
+        ├── openai.ts
+        └── storage.ts
